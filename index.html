@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Milano Site Check</title>
+  <meta name="description" content="How Milano Site Check and the Milano Metal Door Quote builder collect, use, and protect your information." />
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -106,22 +107,26 @@
 
   <div class="container">
     <h2>Privacy Policy</h2>
-    <p class="updated">Last updated: May 1, 2026</p>
+    <p class="updated">Last updated: December 8, 2026</p>
 
-    <p>Milano Site Check ("the App") is operated by Milano Doors &amp; Mouldings. This policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+    <p>Milano Site Check ("the App") is operated by Milano Doors &amp; Mouldings. The App has two parts: <strong>Site Check</strong>, for door and material inspections, and the <strong>Metal Door Quote</strong> builder, for requesting a quote on commercial steel doors and frames. This policy also covers the web version of the App and of the quote builder. It explains what information we collect, how we use it, and your rights regarding your data.</p>
 
     <hr class="divider" />
 
     <h3>1. Information We Collect</h3>
     <p>When you create an account or use the App, we may collect:</p>
     <ul>
-      <li><strong>Account information</strong> — your name, email address, and phone number when you sign up</li>
-      <li><strong>Inspection data</strong> — customer names, site addresses, door measurements, and material quantities you enter during inspections</li>
-      <li><strong>Authentication data</strong> — if you sign in with Apple or Google, we receive your name and email from those providers</li>
-      <li><strong>Device identifiers</strong> — a device-level identifier (such as the Android ID on Android devices) used by our authentication provider to maintain secure sessions and prevent unauthorised access. This identifier is not used for advertising or analytics.</li>
-      <li><strong>App interactions</strong> — basic usage information (such as when you open the app or complete an inspection) used to maintain app functionality and sync data across your devices</li>
+      <li><strong>Account information</strong>: your name, email address, and phone number when you sign up</li>
+      <li><strong>Inspection data</strong>: customer names, site addresses, door measurements, and material quantities you enter during inspections</li>
+      <li><strong>Quote request data</strong>: when you send a quote request, the contact details you enter (your name, company, email, and phone), the project name, delivery or pickup choice, delivery address, when you need the order, notes, and the door, frame, and hardware choices for each opening</li>
+      <li><strong>Files you attach</strong>: door schedules, drawings, or photos you choose to attach to a quote request. The App can only see the files you pick. It never takes photos itself and does not browse your photo library.</li>
+      <li><strong>Newsletter consent</strong>: if you tick the newsletter box when sending a quote, we record that you agreed, the wording you agreed to, and the time</li>
+      <li><strong>IP address</strong>: when you send an inspection or a quote request without signing in, we store your IP address to limit spam and abuse</li>
+      <li><strong>Authentication data</strong>: if you sign in with Apple or Google, we receive your name and email from those providers</li>
+      <li><strong>Device identifiers</strong>: a device-level identifier (such as the Android ID on Android devices) used by our authentication provider to maintain secure sessions and prevent unauthorised access. This identifier is not used for advertising or analytics.</li>
+      <li><strong>App interactions</strong>: basic usage information (such as when you open the App or complete an inspection) used to keep the App working and sync data across your devices</li>
     </ul>
-    <p>We do <strong>not</strong> collect payment information, precise GPS location, device contacts, or advertising identifiers.</p>
+    <p>We do <strong>not</strong> collect payment information, precise GPS location, device contacts, or advertising identifiers. The App contains no ads and no third-party analytics or tracking.</p>
 
     <h3>2. Data Safety Summary</h3>
     <p>The following table summarises the data types collected and how they are used, consistent with our Google Play Data Safety and Apple App Privacy declarations:</p>
@@ -129,96 +134,130 @@
       <tr>
         <th>Data type</th>
         <th>Collected</th>
-        <th>Shared with third party</th>
+        <th>Shared with service provider</th>
         <th>Purpose</th>
       </tr>
       <tr>
         <td>Name</td>
         <td>Yes</td>
-        <td>Supabase (storage)</td>
-        <td>Account management</td>
+        <td>Supabase (storage), Resend (email delivery)</td>
+        <td>Account management, inspection reports, quote requests</td>
       </tr>
       <tr>
         <td>Email address</td>
         <td>Yes</td>
-        <td>Supabase, Resend (email delivery)</td>
-        <td>Account management, inspection reports</td>
+        <td>Supabase (storage), Resend (email delivery)</td>
+        <td>Account management, inspection reports, quote requests and replies</td>
       </tr>
       <tr>
         <td>Phone number</td>
         <td>Yes (optional)</td>
+        <td>Supabase (storage), Resend (email delivery)</td>
+        <td>Account management, quote requests</td>
+      </tr>
+      <tr>
+        <td>Address (job site or delivery address)</td>
+        <td>Yes</td>
+        <td>Supabase (storage), Resend (email delivery), Google (address suggestions)</td>
+        <td>Inspections, quote delivery</td>
+      </tr>
+      <tr>
+        <td>Inspection data (customer names, door specs, materials)</td>
+        <td>Yes</td>
+        <td>Supabase (storage), Resend (email delivery)</td>
+        <td>Core app functionality</td>
+      </tr>
+      <tr>
+        <td>Quote request data (company, project, door and frame specs, notes)</td>
+        <td>Yes</td>
+        <td>Supabase (storage), Resend (email delivery)</td>
+        <td>Preparing your quote</td>
+      </tr>
+      <tr>
+        <td>Files and documents you attach</td>
+        <td>Yes (optional)</td>
+        <td>Resend (email delivery only; file contents are not stored on our servers)</td>
+        <td>Preparing your quote</td>
+      </tr>
+      <tr>
+        <td>IP address</td>
+        <td>Guest submissions only</td>
         <td>Supabase (storage)</td>
-        <td>Account management</td>
+        <td>Spam and abuse prevention</td>
       </tr>
       <tr>
         <td>Device or other IDs</td>
         <td>Yes</td>
         <td>Supabase (authentication)</td>
-        <td>App functionality — secure session management</td>
+        <td>App functionality: secure session management</td>
       </tr>
       <tr>
         <td>App interactions</td>
         <td>Yes</td>
         <td>Supabase (storage)</td>
-        <td>App functionality — data sync</td>
-      </tr>
-      <tr>
-        <td>Inspection data (customer names, addresses, door specs)</td>
-        <td>Yes</td>
-        <td>Supabase (storage), Resend (email delivery)</td>
-        <td>Core app functionality</td>
+        <td>App functionality: data sync</td>
       </tr>
     </table>
-    <p>All data is encrypted in transit using TLS. Users can request full account and data deletion at any time (see Section 9).</p>
+    <p>All data is encrypted in transit using TLS. Users can request full account and data deletion at any time (see Section 10).</p>
 
     <h3>3. Microphone Access</h3>
-    <p>The App requests access to your device microphone solely to enable voice input for notes and comments within the inspection form. Audio is processed on-device by your operating system's speech recognition service and is never recorded or stored by Milano Doors &amp; Mouldings.</p>
+    <p>The App requests access to your device microphone only to enable voice input for notes and comments within the inspection form. Audio is processed on-device by your operating system's speech recognition service and is never recorded or stored by Milano Doors &amp; Mouldings.</p>
 
-    <h3>4. How We Use Your Information</h3>
+    <h3>4. Files and Photos</h3>
+    <p>When you attach a file to a quote request, your device shows its own file or photo picker, and only the files you select are read. They are kept in the App's memory until the App closes, sent with your quote request by email to Milano Doors &amp; Mouldings, and are not uploaded to or stored on our database. On iPhone and iPad, the system may also offer "Take Photo" in that picker; the App itself does not use the camera.</p>
+
+    <h3>5. How We Use Your Information</h3>
     <ul>
       <li>To authenticate you and maintain your account</li>
       <li>To store and sync your inspection drafts across your devices</li>
       <li>To generate and email PDF inspection reports to the designated supplier</li>
+      <li>To send your quote request, its PDF, and any attached files to Milano Doors &amp; Mouldings so we can price it and reply to you</li>
+      <li>To email a copy of your quote request to your account email, if you are signed in and ask for one</li>
+      <li>To suggest addresses as you type a job site or delivery address</li>
+      <li>To prevent duplicate submissions, spam, and abuse</li>
+      <li>To send you our newsletter, only if you ticked the newsletter box. You can unsubscribe at any time using the link in any newsletter or by emailing us.</li>
       <li>To improve the App and troubleshoot issues</li>
     </ul>
     <p>We do not sell your data to third parties and do not use your data for advertising.</p>
 
-    <h3>5. Data Storage &amp; Security</h3>
-    <p>Your account and inspection data is stored securely using <strong>Supabase</strong> (supabase.com), a cloud database provider. Data is encrypted in transit using TLS and at rest. Inspection reports are emailed via <strong>Resend</strong> (resend.com).</p>
-    <p>Lock codes entered in the App are stored on your device only and are never uploaded to our servers.</p>
+    <h3>6. Data Storage &amp; Security</h3>
+    <p>Your account, inspection, and quote request data is stored securely using <strong>Supabase</strong> (supabase.com), a cloud database provider. Data is encrypted in transit using TLS and at rest. Inspection reports and quote requests are emailed via <strong>Resend</strong> (resend.com). Each quote request is saved under a reference number (for example MQ-4K7P2X) that appears on its PDF, files, and emails.</p>
+    <p>Lock codes entered in the App are stored on your device only and are never uploaded to our servers. Quote drafts stay on your device until you send them.</p>
 
-    <h3>6. Third-Party Services</h3>
-    <p>The App uses the following third-party services, each governed by their own privacy policies:</p>
+    <h3>7. Third-Party Services</h3>
+    <p>The App uses the following service providers, each governed by their own privacy policies:</p>
     <ul>
-      <li><a href="https://supabase.com/privacy" target="_blank">Supabase</a> — authentication, session management, and data storage</li>
-      <li><a href="https://resend.com/privacy" target="_blank">Resend</a> — email delivery</li>
-      <li><a href="https://www.apple.com/legal/privacy/" target="_blank">Apple</a> — Sign in with Apple</li>
-      <li><a href="https://policies.google.com/privacy" target="_blank">Google</a> — Sign in with Google</li>
+      <li><a href="https://supabase.com/privacy" target="_blank">Supabase</a>: authentication, session management, and data storage</li>
+      <li><a href="https://resend.com/legal/privacy-policy" target="_blank">Resend</a>: email delivery</li>
+      <li><a href="https://policies.google.com/privacy" target="_blank">Google</a>: address suggestions (Google Places; the address text you type is sent to Google through our server, without your name or account details) and Sign in with Google</li>
+      <li><a href="https://www.apple.com/legal/privacy/" target="_blank">Apple</a>: Sign in with Apple</li>
     </ul>
+    <p>Our service providers may process data outside Canada, including in the United States.</p>
 
-    <h3>7. Data Retention</h3>
-    <p>Your account and inspection data is retained for as long as your account is active. Submitted inspections are retained for record-keeping purposes. You may request deletion of your account and associated data at any time by contacting us or using the in-app account deletion feature.</p>
+    <h3>8. Data Retention</h3>
+    <p>Your account, inspection, and quote request data is retained for as long as your account is active. Submitted inspections and quote requests are retained for record-keeping purposes. Inspection reports and quote requests that have already been emailed to Milano Doors &amp; Mouldings are kept in our business email as sales records. You may request deletion of your account and associated data at any time by contacting us or using the in-app account deletion feature.</p>
 
-    <h3>8. Guest Mode</h3>
-    <p>You may use the App as a guest without creating an account. In guest mode, all data is stored locally on your device only and is not synced to our servers. No account information, device identifiers, or app interactions are collected in guest mode. Guest sessions expire after 7 days of inactivity.</p>
+    <h3>9. Guest Mode</h3>
+    <p>You may use the App as a guest without creating an account. In guest mode, your drafts are stored locally on your device only and are not synced to our servers, and no account information or device identifiers are collected. When you send an inspection or a quote request as a guest, the details you entered and your IP address are sent to our servers and saved so we can deliver the request and limit spam. To delete a request you sent as a guest, email us with its reference number and the email address you used. Guest sessions expire after 7 days of inactivity.</p>
 
-    <h3>9. Your Rights &amp; Account Deletion</h3>
+    <h3>10. Your Rights &amp; Account Deletion</h3>
     <p>You have the right to:</p>
     <ul>
       <li>Access the personal data we hold about you</li>
       <li>Request correction of inaccurate data</li>
       <li>Request deletion of your account and all associated data</li>
+      <li>Withdraw newsletter consent at any time</li>
       <li>Withdraw consent at any time by deleting the App</li>
     </ul>
-    <p>To delete your account and all associated data, use the <strong>Settings → Danger Zone → Delete Account</strong> option within the App, or contact us at <a href="mailto:info@milanodoors.ca">info@milanodoors.ca</a>. Account deletion permanently removes your profile and all inspection data from our servers.</p>
+    <p>To delete your account and all associated data, use the <strong>Settings &rarr; Danger Zone &rarr; Delete Account</strong> option within the App, or contact us at <a href="mailto:info@milanodoors.ca">info@milanodoors.ca</a>. Account deletion permanently removes your profile, your inspection data, and your quote requests from our servers.</p>
 
-    <h3>10. Children's Privacy</h3>
+    <h3>11. Children's Privacy</h3>
     <p>The App is intended for use by adults (18+) in a professional capacity. We do not knowingly collect data from children under 13.</p>
 
-    <h3>11. Changes to This Policy</h3>
+    <h3>12. Changes to This Policy</h3>
     <p>We may update this policy from time to time. We will notify users of significant changes via the App. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
 
-    <h3>12. Contact Us</h3>
+    <h3>13. Contact Us</h3>
     <p>For any privacy-related questions or data requests, contact us at:</p>
     <ul>
       <li><strong>Company:</strong> Milano Doors &amp; Mouldings</li>
