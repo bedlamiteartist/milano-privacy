@@ -107,7 +107,7 @@
 
   <div class="container">
     <h2>Privacy Policy</h2>
-    <p class="updated">Last updated: December 8, 2026</p>
+    <p class="updated">Last updated: December 9, 2026</p>
 
     <p>Milano Site Check ("the App") is operated by Milano Doors &amp; Mouldings. The App has two parts: <strong>Site Check</strong>, for door and material inspections, and the <strong>Metal Door Quote</strong> builder, for requesting a quote on commercial steel doors and frames. This policy also covers the web version of the App and of the quote builder. It explains what information we collect, how we use it, and your rights regarding your data.</p>
 
@@ -121,7 +121,7 @@
       <li><strong>Quote request data</strong>: when you send a quote request, the contact details you enter (your name, company, email, and phone), the project name, delivery or pickup choice, delivery address, when you need the order, notes, and the door, frame, and hardware choices for each opening</li>
       <li><strong>Files you attach</strong>: door schedules, drawings, or photos you choose to attach to a quote request. The App can only see the files you pick. It never takes photos itself and does not browse your photo library.</li>
       <li><strong>Newsletter consent</strong>: if you tick the newsletter box when sending a quote, we record that you agreed, the wording you agreed to, and the time</li>
-      <li><strong>IP address</strong>: when you send an inspection or a quote request without signing in, we store your IP address to limit spam and abuse</li>
+      <li><strong>IP address</strong>: when you send an inspection or a quote request without signing in, we store your IP address to limit spam and abuse. When you use address suggestions, or send a request without signing in, your IP address is also kept for a short time in a request counter that stops the service being flooded; these entries are deleted automatically after a few days</li>
       <li><strong>Authentication data</strong>: if you sign in with Apple or Google, we receive your name and email from those providers</li>
       <li><strong>Device identifiers</strong>: a device-level identifier (such as the Android ID on Android devices) used by our authentication provider to maintain secure sessions and prevent unauthorised access. This identifier is not used for advertising or analytics.</li>
       <li><strong>App interactions</strong>: basic usage information (such as when you open the App or complete an inspection) used to keep the App working and sync data across your devices</li>
@@ -181,7 +181,7 @@
       </tr>
       <tr>
         <td>IP address</td>
-        <td>Guest submissions only</td>
+        <td>Guest submissions; briefly for address suggestions</td>
         <td>Supabase (storage)</td>
         <td>Spam and abuse prevention</td>
       </tr>
@@ -223,6 +223,7 @@
     <h3>6. Data Storage &amp; Security</h3>
     <p>Your account, inspection, and quote request data is stored securely using <strong>Supabase</strong> (supabase.com), a cloud database provider. Data is encrypted in transit using TLS and at rest. Inspection reports and quote requests are emailed via <strong>Resend</strong> (resend.com). Each quote request is saved under a reference number (for example MQ-4K7P2X) that appears on its PDF, files, and emails.</p>
     <p>Lock codes entered in the App are stored on your device only and are never uploaded to our servers. Quote drafts stay on your device until you send them.</p>
+    <p>When you sign out or delete your account, the App removes your inspections, quote drafts, saved door templates, and any requests still waiting to be sent from that device, so the next person using it cannot see them. On Android, App data is excluded from cloud backups and from transfers to a new device.</p>
 
     <h3>7. Third-Party Services</h3>
     <p>The App uses the following service providers, each governed by their own privacy policies:</p>
@@ -235,7 +236,7 @@
     <p>Our service providers may process data outside Canada, including in the United States.</p>
 
     <h3>8. Data Retention</h3>
-    <p>Your account, inspection, and quote request data is retained for as long as your account is active. Submitted inspections and quote requests are retained for record-keeping purposes. Inspection reports and quote requests that have already been emailed to Milano Doors &amp; Mouldings are kept in our business email as sales records. You may request deletion of your account and associated data at any time by contacting us or using the in-app account deletion feature.</p>
+    <p>Your account, inspection, and quote request data is retained for as long as your account is active. Submitted inspections and quote requests are retained for record-keeping purposes. Inspection reports and quote requests that have already been emailed to Milano Doors &amp; Mouldings are kept in our business email as sales records. You may request deletion of your account and associated data at any time by contacting us or using the in-app account deletion feature. IP addresses kept in request counters (see Section 1) are deleted automatically after a few days.</p>
 
     <h3>9. Guest Mode</h3>
     <p>You may use the App as a guest without creating an account. In guest mode, your drafts are stored locally on your device only and are not synced to our servers, and no account information or device identifiers are collected. When you send an inspection or a quote request as a guest, the details you entered and your IP address are sent to our servers and saved so we can deliver the request and limit spam. To delete a request you sent as a guest, email us with its reference number and the email address you used. Guest sessions expire after 7 days of inactivity.</p>
